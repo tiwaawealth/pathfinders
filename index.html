@@ -1,7 +1,64 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Discover global jobs, internships, fellowships and remote opportunities."><meta name="theme-color" content="#102b46"><title>Pathfinders | Global Career Opportunities</title><link rel="stylesheet" href="assets/styles.css"><script defer src="assets/app.js"></script></head>
-<body><header class="site-header"><a class="brand" href="/"><span class="brand-mark">✦</span> PATHFINDERS</a><nav><a href="#jobs">Find jobs</a><a href="#about">About</a><a class="nav-button" href="#jobs">Explore opportunities</a></nav></header>
-<main><section class="hero"><div class="eyebrow">GLOBAL CAREER OPPORTUNITIES</div><h1>Your next opportunity<br><em>starts here.</em></h1><p>Discover jobs, internships, fellowships and remote opportunities from organisations around the world.</p><form id="searchForm" class="search-panel"><input id="q" placeholder="Job title, skill or organisation" aria-label="Search jobs"><input id="loc" placeholder="Location or remote" aria-label="Location"><button type="submit">Search opportunities →</button></form><div class="hero-note">Explore opportunities. Find your direction. Make your next move.</div></section>
-<section class="section" id="jobs"><div class="section-heading"><div><div class="eyebrow dark">CURATED OPPORTUNITIES</div><h2>Find the right opportunity</h2><p class="muted">Explore current openings from across the globe.</p></div><span id="count" class="count">Loading opportunities…</span></div><div class="filters"><select id="type" aria-label="Opportunity type"><option value="">All opportunity types</option><option>Full-time</option><option>Part-time</option><option>Contract</option><option>Internship</option><option>Fellowship</option><option>Graduate Trainee</option><option>Volunteer</option></select><select id="mode" aria-label="Work mode"><option value="">All work modes</option><option>Remote</option><option>Hybrid</option><option>On-site</option></select><select id="sort" aria-label="Sort jobs"><option value="newest">Most recent</option><option value="deadline">Closing soon</option></select></div><div id="jobsGrid" class="jobs-grid"><div class="empty">Loading opportunities…</div></div><div id="empty" class="empty hidden">No opportunities match your search. Try changing your filters.</div></section>
-<section class="about" id="about"><div class="eyebrow">ABOUT PATHFINDERS</div><h2>Good opportunities<br>should be easier to find.</h2><p>Pathfinders brings career opportunities into one accessible place, helping people discover roles that match their skills, interests and ambitions.</p></section></main>
-<footer><a class="brand light" href="/">✦ PATHFINDERS</a><span>Discover. Apply. Move forward.</span><span>© <span id="year"></span> Pathfinders</span></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover global jobs, internships, fellowships and remote opportunities. Filter opportunities by location, Nigerian eligibility and application deadlines.">
+  <meta name="theme-color" content="#102b46">
+  <title>Pathfinders | Global Career Opportunities</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">✦</span> PATHFINDERS</a>
+    <nav><a href="#jobs">Find jobs</a><a href="#about">About</a><a class="nav-button" href="#jobs">Explore opportunities</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">GLOBAL CAREER OPPORTUNITIES</div>
+      <h1>Your next opportunity<br><em>starts here.</em></h1>
+      <p>Discover jobs, internships, fellowships and remote opportunities from organisations around the world.</p>
+      <form id="searchForm" class="search-panel">
+        <input id="q" placeholder="Job title, skill or organisation" aria-label="Search jobs">
+        <input id="loc" placeholder="Location or remote" aria-label="Location">
+        <button type="submit">Search opportunities →</button>
+      </form>
+      <div class="hero-note">Explore opportunities. Find your direction. Make your next move.</div>
+    </section>
+    <section class="section" id="jobs">
+      <div class="section-heading">
+        <div><div class="eyebrow dark">CURATED OPPORTUNITIES</div><h2>Find the right opportunity</h2><p class="muted">Explore current openings from across the globe.</p></div>
+        <span id="count" class="count">Loading opportunities…</span>
+      </div>
+      <div class="filters">
+        <select id="type" aria-label="Opportunity type">
+          <option value="">All opportunity types</option><option>Full-time</option><option>Part-time</option><option>Contract</option><option>Internship</option><option>Fellowship</option><option>Graduate Trainee</option><option>Volunteer</option>
+        </select>
+        <select id="mode" aria-label="Work mode"><option value="">All work modes</option><option>Remote</option><option>Hybrid</option><option>On-site</option></select>
+        <select id="eligibility" aria-label="Nigerian applicant eligibility">
+          <option value="">All eligibility</option>
+          <option value="eligible">Open to Nigerians</option>
+          <option value="check">Eligibility to be checked</option>
+          <option value="restricted">Location / work restrictions</option>
+          <option value="not_eligible">Not open to Nigerians</option>
+        </select>
+        <select id="deadline" aria-label="Deadline filter">
+          <option value="">All active deadlines</option>
+          <option value="soon">Closing within 3 days</option>
+          <option value="week">Closing within 7 days</option>
+          <option value="open">More than 7 days left</option>
+        </select>
+        <select id="sort" aria-label="Sort jobs"><option value="newest">Most recent</option><option value="deadline">Closing soon</option></select>
+      </div>
+      <div id="jobsGrid" class="jobs-grid"><div class="empty">Loading opportunities…</div></div>
+    </section>
+    <section class="about" id="about">
+      <div class="eyebrow">ABOUT PATHFINDERS</div>
+      <h2>Good opportunities<br>should be easier to find.</h2>
+      <p>Pathfinders brings career opportunities into one accessible place, helping people discover roles that match their skills, interests and ambitions. Eligibility and closing dates are shown to help applicants make informed decisions. Always confirm requirements on the employer's official application page.</p>
+    </section>
+  </main>
+  <footer><a class="brand light" href="/">✦ PATHFINDERS</a><span>Discover. Apply. Move forward.</span><span>© <span id="year"></span> Pathfinders</span></footer>
+</body>
+</html>
