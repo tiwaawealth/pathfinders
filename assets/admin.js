@@ -43,6 +43,7 @@
   }
 
   function clearForm() {
+    delete $('jobForm').dataset.editIndex;
     $('jobForm').reset(); $('jobId').value = ''; $('formHeading').textContent = 'Add an opportunity';
     $('saveBtn').textContent = 'Save listing'; setStatus('');
   }
