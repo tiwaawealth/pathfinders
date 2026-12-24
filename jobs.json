@@ -10,12 +10,20 @@
       "work_mode": "Remote",
       "deadline": "2026-12-29",
       "application_url": "https://inspira.un.org/psc/UNCAREERS/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&JobOpeningId=290290&Page=UN_JOB_DETAIL&languageCd=ENG",
-      "skills": ["Research", "Report Writing", "Data Visualisation", "Communication", "Project Support"],
+      "skills": [
+        "Research",
+        "Report Writing",
+        "Data Visualisation",
+        "Communication",
+        "Project Support"
+      ],
       "qualifications": "Final-year undergraduate students, master's or PhD students, or eligible graduates in a relevant field.",
       "description": "Six-month full-time internship supporting recovery readiness research, reports, presentations, data visualisation and knowledge management. Unpaid.",
       "featured": true,
       "status": "published",
-      "created_at": "2026-12-24"
+      "created_at": "2026-12-24",
+      "nigeria_eligibility": "check",
+      "eligibility_notes": "The listing does not establish nationality-specific access. Confirm visa, work-location and remote-work conditions with UNDRR."
     },
     {
       "id": "fao-africa-intern-2601980",
@@ -27,12 +35,19 @@
       "work_mode": "On-site",
       "deadline": "2026-12-31",
       "application_url": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2601980&lang=en",
-      "skills": ["Research", "Agriculture", "Communication", "Project Support"],
+      "skills": [
+        "Research",
+        "Agriculture",
+        "Communication",
+        "Project Support"
+      ],
       "qualifications": "Applicants aged 21–30 who are enrolled in a recognised university or recently graduated. Must have residence or immigration status in the placement country before starting.",
       "description": "FAO internship programme lasting 3–11 months. Eligible interns may receive a monthly stipend of up to USD 700 in local currency, subject to the programme conditions. Applicants bear accommodation costs.",
       "featured": false,
       "status": "published",
-      "created_at": "2026-12-24"
+      "created_at": "2026-12-24",
+      "nigeria_eligibility": "restricted",
+      "eligibility_notes": "Applicants must already hold residence or immigration status in the country of the placement before starting."
     },
     {
       "id": "au-internship-1506",
@@ -44,12 +59,20 @@
       "work_mode": "On-site",
       "deadline": "2026-12-31",
       "application_url": "https://jobs.au.int/job/Internship-Program/1506-en_US/",
-      "skills": ["Administration", "Research", "Communication", "ICT", "Programme Support"],
+      "skills": [
+        "Administration",
+        "Research",
+        "Communication",
+        "ICT",
+        "Programme Support"
+      ],
       "qualifications": "African Union member-state nationals. Final-year undergraduate students or eligible graduates with relevant qualifications. Applicants must meet the programme age and language requirements. The mandatory AU CV template is required.",
       "description": "Full-time internship providing professional exposure across African Union departments, including human resources, information systems, agriculture, education, humanitarian affairs and programme management. Travel and living costs are the responsibility of interns.",
       "featured": false,
       "status": "published",
-      "created_at": "2026-12-24"
+      "created_at": "2026-12-24",
+      "nigeria_eligibility": "eligible",
+      "eligibility_notes": "Nigerian nationals fall within the African Union member-state nationality criterion; all academic, age and language requirements still apply."
     },
     {
       "id": "undrr-partnerships-289481",
@@ -61,12 +84,19 @@
       "work_mode": "On-site",
       "deadline": "2027-01-01",
       "application_url": "https://inspira.un.org/psc/UNCAREERS/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&JobOpeningId=289481&Page=UN_JOB_DETAIL&languageCd=ENG",
-      "skills": ["Partnership Development", "Research", "Information Management", "Communication"],
+      "skills": [
+        "Partnership Development",
+        "Research",
+        "Information Management",
+        "Communication"
+      ],
       "qualifications": "Final-year undergraduate students or graduate students and eligible graduates. Business administration, information management and social sciences are relevant fields. English fluency required.",
       "description": "Six-month internship supporting UNDRR partnership activities in its Regional Office for Arab States. Full-time and unpaid. Travel, visa and living expenses are the responsibility of interns.",
       "featured": false,
       "status": "published",
-      "created_at": "2026-12-24"
+      "created_at": "2026-12-24",
+      "nigeria_eligibility": "check",
+      "eligibility_notes": "Confirm nationality, visa and host-country requirements for the Cairo placement with UNDRR."
     },
     {
       "id": "unep-programme-comms-290593",
@@ -78,12 +108,19 @@
       "work_mode": "On-site",
       "deadline": "2027-01-04",
       "application_url": "https://careers.un.org/jobSearchDescription/290593?language=en",
-      "skills": ["Communication", "Programme Support", "Research", "Report Writing"],
+      "skills": [
+        "Communication",
+        "Programme Support",
+        "Research",
+        "Report Writing"
+      ],
       "qualifications": "Review the official UN vacancy description for the required degree, academic background and language criteria.",
       "description": "Two internship positions supporting programme and communication activities within the United Nations Environment Programme.",
       "featured": false,
       "status": "published",
-      "created_at": "2026-12-24"
+      "created_at": "2026-12-24",
+      "nigeria_eligibility": "check",
+      "eligibility_notes": "Check the official vacancy for nationality, visa and host-country requirements for Nairobi."
     },
     {
       "id": "unhabitat-programme-290949",
@@ -95,12 +132,19 @@
       "work_mode": "On-site",
       "deadline": "2027-01-06",
       "application_url": "https://careers.un.org/jobSearchDescription/290949?language=en",
-      "skills": ["Programme Management", "Research", "Administration", "Communication"],
+      "skills": [
+        "Programme Management",
+        "Research",
+        "Administration",
+        "Communication"
+      ],
       "qualifications": "Consult the official vacancy description for detailed academic and eligibility requirements.",
       "description": "Internship supporting programme management activities at the United Nations Human Settlements Programme in Cairo.",
       "featured": false,
       "status": "published",
-      "created_at": "2026-12-24"
+      "created_at": "2026-12-24",
+      "nigeria_eligibility": "check",
+      "eligibility_notes": "Check the official vacancy for nationality, visa and host-country requirements for Cairo."
     },
     {
       "id": "unep-environment-290862",
@@ -112,12 +156,19 @@
       "work_mode": "On-site",
       "deadline": "2027-01-07",
       "application_url": "https://careers.un.org/jobSearchDescription/290862?language=en",
-      "skills": ["Environmental Research", "Policy Analysis", "Report Writing", "Stakeholder Engagement"],
+      "skills": [
+        "Environmental Research",
+        "Policy Analysis",
+        "Report Writing",
+        "Stakeholder Engagement"
+      ],
       "qualifications": "Relevant final-year undergraduate, graduate or recently completed university qualification in international relations, environmental studies or a related field. English required.",
       "description": "Six-month UNEP internship supporting environmental policy research, intergovernmental processes, briefings, meetings and programme activities. Unpaid.",
       "featured": false,
       "status": "published",
-      "created_at": "2026-12-24"
+      "created_at": "2026-12-24",
+      "nigeria_eligibility": "check",
+      "eligibility_notes": "Check the official vacancy for nationality, visa and host-country requirements for New York."
     },
     {
       "id": "allenai-research-8319350",
@@ -129,12 +180,20 @@
       "work_mode": "On-site",
       "deadline": "2027-01-08",
       "application_url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350",
-      "skills": ["Artificial Intelligence", "Machine Learning", "PyTorch", "Research", "Software Engineering"],
+      "skills": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "PyTorch",
+        "Research",
+        "Software Engineering"
+      ],
       "qualifications": "PhD candidates or master's and undergraduate students with strong research backgrounds. Strong software engineering and deep learning framework skills required. Visa sponsorship is available.",
       "description": "Twelve-week research internship contributing to open foundation models, AI research, open-source software and scientific publications. Competitive annualised compensation varies by academic level.",
       "featured": false,
       "status": "published",
-      "created_at": "2026-12-24"
+      "created_at": "2026-12-24",
+      "nigeria_eligibility": "check",
+      "eligibility_notes": "The listing mentions visa sponsorship; confirm international applicant eligibility and sponsorship conditions with the employer."
     },
     {
       "id": "glf-community-intern-2027",
@@ -146,12 +205,19 @@
       "work_mode": "Remote",
       "deadline": "2027-01-10",
       "application_url": "https://students.landscapealliance.org/apply",
-      "skills": ["Community Engagement", "Youth Engagement", "Communication", "Programme Support"],
+      "skills": [
+        "Community Engagement",
+        "Youth Engagement",
+        "Communication",
+        "Programme Support"
+      ],
       "qualifications": "Bachelor's or master's degree and English language proficiency.",
       "description": "Six-month remote internship supporting community building and youth engagement within a global environmental organisation.",
       "featured": false,
       "status": "published",
-      "created_at": "2026-12-24"
+      "created_at": "2026-12-24",
+      "nigeria_eligibility": "check",
+      "eligibility_notes": "The stated remote time-zone range includes Nigeria, but confirm country eligibility and any hiring restrictions with the programme."
     },
     {
       "id": "taiwan-tiip-2027",
@@ -163,12 +229,19 @@
       "work_mode": "On-site",
       "deadline": "2027-01-15",
       "application_url": "https://tiip.dia.sinica.edu.tw/",
-      "skills": ["Scientific Research", "Data Analysis", "Laboratory Research", "Academic Writing"],
+      "skills": [
+        "Scientific Research",
+        "Data Analysis",
+        "Laboratory Research",
+        "Academic Writing"
+      ],
       "qualifications": "Final-year undergraduate students, master's students or eligible degree holders. Relevant academic and research requirements apply.",
       "description": "Two-month international research internship offering hands-on scientific training at Academia Sinica and partner universities. Provides a monthly stipend of NTD 30,000 and partial airfare reimbursement.",
       "featured": false,
       "status": "published",
-      "created_at": "2026-12-24"
+      "created_at": "2026-12-24",
+      "nigeria_eligibility": "check",
+      "eligibility_notes": "Confirm nationality and participation requirements for Nigerian applicants on the official programme site."
     },
     {
       "id": "un-economic-policy-290939",
@@ -180,12 +253,20 @@
       "work_mode": "On-site",
       "deadline": "2027-01-05",
       "application_url": "https://careers.un.org/jobSearchDescription/290939?language=en",
-      "skills": ["Economic Research", "Policy Analysis", "Data Analysis", "Report Writing", "Stakeholder Engagement"],
+      "skills": [
+        "Economic Research",
+        "Policy Analysis",
+        "Data Analysis",
+        "Report Writing",
+        "Stakeholder Engagement"
+      ],
       "qualifications": "Applicants must meet the UN internship academic eligibility requirements, including relevant graduate-level study, final-year undergraduate study or eligible graduation. English required.",
       "description": "Six-month internship supporting economic and policy research, analysis and programme-related activities within the United Nations Resident Coordinator System. Unpaid.",
       "featured": false,
       "status": "published",
-      "created_at": "2026-12-24"
+      "created_at": "2026-12-24",
+      "nigeria_eligibility": "check",
+      "eligibility_notes": "Confirm nationality, visa and host-country requirements for the Beijing placement."
     }
   ]
 }
