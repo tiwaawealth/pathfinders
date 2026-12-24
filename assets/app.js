@@ -33,7 +33,7 @@
     if (days === null) return { key: 'unknown', label: 'Check deadline' };
     if (days < 0) return { key: 'expired', label: 'Expired' };
     if (days === 0) return { key: 'today', label: 'Closes today' };
-    if (days <= 3) return { key: 'soon', label: 'Closing soon' };
+    if (days <= 7) return { key: 'soon', label: 'Closing soon' };
     return { key: 'open', label: 'Open' };
   }
 
