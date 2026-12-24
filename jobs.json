@@ -1,3 +1,27 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "id": "undrr-intern-290290",
+      "title": "Intern – Recovery Readiness Unit",
+      "organisation": "United Nations Office for Disaster Risk Reduction",
+      "employment_type": "Internship",
+      "category": "International Development",
+      "location": "Geneva, Switzerland / Remote",
+      "work_mode": "Remote",
+      "deadline": "2026-12-29",
+      "application_url": "https://inspira.un.org/psc/UNCAREERS/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&JobOpeningId=290290&Page=UN_JOB_DETAIL&languageCd=ENG",
+      "skills": [
+        "Research",
+        "Report Writing",
+        "Data Visualisation",
+        "Communication",
+        "Project Support"
+      ],
+      "qualifications": "Final-year undergraduate students, master's or PhD students, or eligible graduates in a relevant field. Good English communication and data visualisation skills required.",
+      "description": "Six-month full-time internship with the United Nations Office for Disaster Risk Reduction. Support recovery readiness research, prepare reports and presentations, contribute to data visualisation, support meetings and assist with knowledge management. This internship is unpaid.",
+      "featured": true,
+      "status": "published",
+      "created_at": "2026-12-24"
+    }
+  ]
 }
