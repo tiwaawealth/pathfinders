@@ -63,3 +63,24 @@ Netlify and GitHub free-plan limits and terms can change. Monitor the account's 
 - Change the listing to `draft` and confirm it disappears.
 - Set a past deadline and confirm it disappears.
 - Remove the test listing before public launch if it is not a real vacancy.
+
+
+## Automated vacancy discovery (free draft workflow)
+
+Pathfinders includes an optional GitHub Actions discovery job for recent humanitarian vacancies from the ReliefWeb public Jobs API. It runs daily at 06:17 UTC and can also be started manually from **Actions → Pathfinders vacancy discovery → Run workflow**.
+
+### One-time setup
+1. Request an approved API `appname` from ReliefWeb using its [API documentation](https://apidoc.reliefweb.int/). The read API requires an approved appname; it is not an unrestricted anonymous feed.
+2. In GitHub, open **Settings → Secrets and variables → Actions → New repository secret**.
+3. Name the secret `RELIEFWEB_APPNAME` and paste the approved appname.
+4. Open **Actions** and manually run **Pathfinders vacancy discovery** once to test it.
+
+### Review before publishing
+- New records are added to `jobs.json` with `status: "draft"`.
+- Drafts do not appear on the public website.
+- Every discovered record is marked `review_required: true` and `source_verified: false`.
+- Review the employer, vacancy page, deadline, location, application instructions and Nigerian applicant eligibility.
+- Change `status` to `published` only after checking the official employer vacancy page.
+- The workflow deduplicates records by source ID and URL. It does not automatically delete, verify or publish vacancies.
+
+The discovery workflow uses GitHub Actions and Python's standard library. It does not require a paid database, paid API subscription, Netlify Function or billing-enabled service. ReliefWeb API access is subject to its appname approval, terms and usage limits.
