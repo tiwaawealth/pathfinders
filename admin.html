@@ -1,1 +1,110 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pathfinders | Publishing guide</title><link rel="stylesheet" href="assets/styles.css"></head><body><header class="site-header"><a class="brand" href="/">✦ PATHFINDERS</a><a href="/" class="muted">← View public website</a></header><main class="section"><div class="eyebrow dark">ADMINISTRATOR GUIDE</div><h1>Manage opportunities</h1><p class="muted">Pathfinders uses a free, file-based publishing workflow. There is no paid database and no public admin password.</p><article class="job-card"><h2>How to publish a job</h2><ol><li>Sign in to the GitHub account that owns the Pathfinders repository.</li><li>Open the <strong>jobs.json</strong> file in the repository.</li><li>Choose Edit (pencil icon).</li><li>Add a new job object inside the <code>jobs</code> array. Follow the example in the README.</li><li>Choose Commit changes. Netlify will automatically redeploy the website.</li><li>Check the public website and confirm the job appears correctly.</li></ol><p><strong>Important:</strong> Only repository collaborators with write access can publish changes. Never add passwords, private applicant data or API keys to jobs.json.</p><p><a class="apply" href="https://github.com/">Open GitHub ↗</a></p></article><article class="job-card" style="margin-top:18px"><h2>Before publishing</h2><ul><li>Verify the vacancy on the employer's official website.</li><li>Use the official external application URL.</li><li>Check the deadline and location.</li><li>Set status to <code>published</code> only after verification.</li><li>Remove or update listings when the deadline passes or the employer closes applications.</li></ul></article><article class="job-card" style="margin-top:18px"><h2>Automated vacancy discovery</h2><p>Pathfinders can check the ReliefWeb public Jobs API daily and place newly discovered vacancies in the review queue. This process does not publish jobs automatically.</p><ol><li>Request an approved API appname from <a href="https://apidoc.reliefweb.int/">ReliefWeb API</a>.</li><li>In GitHub, open Settings → Secrets and variables → Actions.</li><li>Create a repository secret named <code>RELIEFWEB_APPNAME</code> and enter the approved appname.</li><li>Open Actions → Pathfinders vacancy discovery → Run workflow.</li><li>Review new records in <code>jobs.json</code>. Discovered vacancies have <code>status: "draft"</code>.</li><li>Verify the original employer vacancy, application URL, deadline, location and Nigerian eligibility before changing the status to <code>published</code>.</li></ol><p><strong>Important:</strong> Drafts are not visible on the public website. Do not publish a vacancy until it has been checked against the employer's official page.</p><p><a class="apply" href="https://github.com/tiwaawealth/pathfinders/actions">Open discovery workflow ↗</a></p></article></main><footer><a class="brand light" href="/">✦ PATHFINDERS</a><span>Administrator publishing guide</span></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Pathfinders administrator workspace for preparing and reviewing opportunity listings.">
+  <title>Pathfinders | Admin workspace</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    .admin-wrap{max-width:1240px;margin:auto;padding:44px 24px 72px}
+    .admin-intro{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:26px}
+    .admin-actions{display:flex;gap:10px;flex-wrap:wrap}
+    .admin-btn{border:1px solid #d5e0e8;background:#fff;color:#24445e;border-radius:8px;padding:11px 15px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+    .admin-btn.primary{background:#1675ba;color:#fff;border-color:#1675ba}
+    .admin-btn.danger{color:#a52828;border-color:#efcccc}
+    .admin-btn:disabled{opacity:.45;cursor:not-allowed}
+    .admin-note{padding:14px 16px;background:#eef5fb;border-radius:10px;color:#315b7b;font-size:13px;margin:18px 0 26px}
+    .admin-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+    .admin-stat{border:1px solid #e1e8ee;border-radius:12px;padding:16px}
+    .admin-stat strong{display:block;font-size:25px;color:#172b3d}
+    .admin-stat span{font-size:12px;color:#6b7c8c}
+    .admin-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(320px,.9fr);gap:20px;align-items:start}
+    .admin-panel{border:1px solid #e1e8ee;border-radius:14px;padding:20px;background:#fff}
+    .admin-panel h2{font-size:20px;margin:0 0 16px}
+    .admin-list{display:grid;gap:10px}
+    .admin-item{border:1px solid #e5ebf0;border-radius:10px;padding:14px}
+    .admin-item h3{font-size:15px;margin:0 0 4px}
+    .admin-item p{font-size:12px;color:#687b8e;margin:3px 0}
+    .admin-item-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+    .admin-tag{font-size:10px;font-weight:800;padding:4px 8px;border-radius:20px;background:#edf5fa;color:#24648d;white-space:nowrap}
+    .admin-tag.published{background:#e9f7ef;color:#187344}
+    .admin-tag.draft{background:#fff2db;color:#93630b}
+    .admin-item-actions{display:flex;gap:8px;margin-top:10px}
+    .admin-item-actions button{font-size:11px;padding:6px 9px}
+    .admin-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .admin-field{display:flex;flex-direction:column;gap:5px}
+    .admin-field.full{grid-column:1/-1}
+    .admin-field label{font-size:12px;font-weight:700;color:#42586b}
+    .admin-field input,.admin-field select,.admin-field textarea{width:100%;border:1px solid #dce4eb;border-radius:8px;padding:10px 11px;font:inherit;font-size:13px;color:#172b3d;background:#fff}
+    .admin-field textarea{min-height:78px;resize:vertical}
+    .admin-check{display:flex;align-items:center;gap:8px;font-size:13px;color:#42586b}
+    .admin-form-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+    .admin-empty{padding:22px;text-align:center;background:#f7f9fb;border-radius:10px;color:#718294;font-size:13px}
+    .admin-filter{width:100%;padding:10px;border:1px solid #dce4eb;border-radius:8px;margin-bottom:12px;font:inherit}
+    .admin-status{font-size:12px;color:#187344;min-height:18px;margin-top:10px}
+    @media(max-width:850px){.admin-layout{grid-template-columns:1fr}.admin-stats{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:520px){.admin-intro{flex-direction:column}.admin-form{grid-template-columns:1fr}.admin-field.full{grid-column:auto}.admin-stats{grid-template-columns:1fr 1fr}}
+  </style>
+  <script defer src="assets/admin.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">✦</span> PATHFINDERS</a>
+    <a href="/" class="muted">← View public website</a>
+  </header>
+  <main class="admin-wrap">
+    <div class="eyebrow dark">ADMINISTRATOR WORKSPACE</div>
+    <div class="admin-intro">
+      <div><h1 style="margin:8px 0">Manage opportunities</h1><p class="muted">Prepare, review and export your vacancy listings.</p></div>
+      <div class="admin-actions">
+        <button class="admin-btn" id="reloadBtn" type="button">Reload live listings</button>
+        <button class="admin-btn primary" id="exportBtn" type="button">Download jobs.json</button>
+      </div>
+    </div>
+    <div class="admin-note"><strong>How publishing works:</strong> This free workspace edits a local copy in your browser and downloads the updated <code>jobs.json</code>. It does not store changes on a server or contain a GitHub password/token. After downloading, upload the file to the repository on GitHub and commit it; Netlify will redeploy automatically. Keep repository write access restricted to trusted administrators.</div>
+    <section class="admin-stats" aria-label="Listing summary">
+      <div class="admin-stat"><strong id="totalCount">—</strong><span>Total listings</span></div>
+      <div class="admin-stat"><strong id="publishedCount">—</strong><span>Published</span></div>
+      <div class="admin-stat"><strong id="draftCount">—</strong><span>Drafts</span></div>
+      <div class="admin-stat"><strong id="reviewCount">—</strong><span>Needs eligibility review</span></div>
+    </section>
+    <div class="admin-layout">
+      <section class="admin-panel">
+        <h2>Opportunity listings</h2>
+        <input class="admin-filter" id="listSearch" type="search" placeholder="Search title, organisation or location" aria-label="Search listings">
+        <div class="admin-list" id="listingList"><div class="admin-empty">Loading listings…</div></div>
+      </section>
+      <section class="admin-panel" id="editorPanel">
+        <h2 id="formHeading">Add an opportunity</h2>
+        <form id="jobForm">
+          <input type="hidden" id="jobId">
+          <div class="admin-form">
+            <div class="admin-field full"><label for="title">Job title *</label><input id="title" required maxlength="180"></div>
+            <div class="admin-field full"><label for="organisation">Organisation *</label><input id="organisation" required maxlength="180"></div>
+            <div class="admin-field"><label for="employment_type">Opportunity type *</label><select id="employment_type" required><option value="">Select type</option><option>Full-time</option><option>Part-time</option><option>Contract</option><option>Internship</option><option>Fellowship</option><option>Graduate Trainee</option><option>Volunteer</option></select></div>
+            <div class="admin-field"><label for="category">Category</label><input id="category" placeholder="e.g. International Development"></div>
+            <div class="admin-field"><label for="location">Location *</label><input id="location" required></div>
+            <div class="admin-field"><label for="work_mode">Work mode *</label><select id="work_mode" required><option value="">Select mode</option><option>Remote</option><option>Hybrid</option><option>On-site</option></select></div>
+            <div class="admin-field"><label for="deadline">Application deadline *</label><input id="deadline" type="date" required></div>
+            <div class="admin-field"><label for="nigeria_eligibility">Nigerian eligibility</label><select id="nigeria_eligibility"><option value="check">Eligibility to be checked</option><option value="eligible">Open to Nigerians</option><option value="restricted">Location / work restrictions</option><option value="not_eligible">Not open to Nigerians</option></select></div>
+            <div class="admin-field full"><label for="eligibility_notes">Eligibility notes</label><textarea id="eligibility_notes" placeholder="Explain nationality, visa, work-authorisation or location conditions."></textarea></div>
+            <div class="admin-field full"><label for="application_url">Official application URL *</label><input id="application_url" type="url" placeholder="https://" required></div>
+            <div class="admin-field full"><label for="skills">Key skills (separate with commas)</label><input id="skills" placeholder="Research, Communication, Project Management"></div>
+            <div class="admin-field full"><label for="qualifications">Qualifications</label><textarea id="qualifications"></textarea></div>
+            <div class="admin-field full"><label for="description">Description *</label><textarea id="description" required></textarea></div>
+            <div class="admin-field"><label for="status">Publication status</label><select id="status"><option value="draft">Draft — hidden from public</option><option value="published">Published — visible publicly</option></select></div>
+            <div class="admin-field" style="justify-content:end"><label class="admin-check"><input id="featured" type="checkbox"> Feature this opportunity</label></div>
+          </div>
+          <div class="admin-form-actions">
+            <button class="admin-btn primary" type="submit" id="saveBtn">Save listing</button>
+            <button class="admin-btn" type="button" id="clearBtn">Clear form</button>
+          </div>
+          <div class="admin-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer><a class="brand light" href="/">✦ PATHFINDERS</a><span>Administrator workspace · Free file-based publishing</span></footer>
+</body>
+</html>
